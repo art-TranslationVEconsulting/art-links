@@ -1,42 +1,275 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ART Translation & Consulting</title>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@500;600;700&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'IBM Plex Sans','IBM Plex Sans Arabic',sans-serif}
-body{background:#04352F;color:#D6A467;min-height:100vh;display:flex;justify-content:center;padding:48px 16px}
-.c{width:100%;max-width:520px;text-align:center}
-.top-img{width:96px;height:96px;object-fit:contain;margin:0 auto 12px;display:block}
-h1{font-size:1.45rem;color:#D4A061;margin-bottom:16px}
-.soc{display:flex;justify-content:center;gap:22px;margin-bottom:32px}
-.soc svg{width:27px;height:27px;fill:#D4A770}
-.list{display:flex;flex-direction:column;gap:15px}
-.btn{display:flex;align-items:center;justify-content:space-between;background:#D4A770;color:#452F14;text-decoration:none;height:66px;padding:7px 18px 7px 9px;border-radius:50px;font-weight:600;font-size:1rem}
-.badge{width:52px;height:52px;border-radius:50%;background:#fff;padding:5px;display:flex;align-items:center;justify-content:center;overflow:hidden;flex-shrink:0}
-.badge img{width:100%;height:100%;object-fit:contain}
-.mid{flex:1;text-align:center}
-.sub{font-size:.78rem;opacity:.8;margin-top:2px}
-.dots{width:20px;opacity:.7;font-size:1.2rem;flex-shrink:0}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ART Translation & Consulting</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #F6F1E7;
+      color: #04352F;
+      font-family: 'IBM Plex Sans Arabic', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      overflow-x: hidden;
+    }
+
+    .page {
+      width: 100%;
+      max-width: 480px;
+      min-height: 100vh;
+      background-color: #F6F1E7;
+      padding-bottom: 60px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* القوس الأخضر العلوي */
+    .header {
+      position: relative;
+      background-color: #04352F;
+      color: #F6F1E7;
+      text-align: center;
+      padding: 46px 24px 72px;
+      border-bottom-left-radius: 50% 110px;
+      border-bottom-right-radius: 50% 110px;
+      margin: 0 -24px;
+    }
+
+    .logo {
+      width: 82px;
+      height: 82px;
+      object-fit: contain;
+      margin-bottom: 18px;
+      display: inline-block;
+    }
+
+    .brand-title {
+      font-family: 'Cinzel', serif;
+      font-size: 3rem;
+      font-weight: 400;
+      color: #C89F5D;
+      letter-spacing: 0.42em;
+      padding-left: 0.42em; /* لتوسيط النص مع التباعد */
+      line-height: 1.1;
+      margin-bottom: 12px;
+      direction: ltr;
+    }
+
+    .brand-sub {
+      font-family: 'IBM Plex Sans Arabic', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 400;
+      color: #D9E2DF;
+      letter-spacing: 0.24em;
+      padding-left: 0.24em;
+      text-transform: uppercase;
+      direction: ltr;
+    }
+
+    /* قسم الشعارات */
+    .intro {
+      text-align: center;
+      padding: 40px 28px 28px;
+    }
+
+    .headline-ar {
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: #04352F;
+      margin-bottom: 14px;
+    }
+
+    .headline-tr {
+      font-family: 'Cinzel', serif;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: #8C6A3E;
+      letter-spacing: 0.16em;
+      line-height: 1.6;
+      margin-bottom: 18px;
+      direction: ltr;
+    }
+
+    .accredited-box {
+      display: inline-block;
+      width: 100%;
+      max-width: 260px;
+      border-top: 1px solid #D2B88D;
+      border-bottom: 1px solid #D2B88D;
+      padding: 11px 12px;
+      font-size: 0.98rem;
+      font-weight: 500;
+      color: #04352F;
+    }
+
+    /* قائمة الروابط */
+    .links {
+      padding: 16px 32px 0;
+    }
+
+    .link-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 6px;
+      text-decoration: none;
+      border-bottom: 1px solid #DFD3BE;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .link-item:hover {
+      background-color: rgba(200, 159, 93, 0.08);
+    }
+
+    .link-right {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .link-icon {
+      width: 24px;
+      height: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #8C6A3E;
+      flex-shrink: 0;
+    }
+
+    .link-icon svg {
+      width: 22px;
+      height: 22px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.6;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .link-ar {
+      font-size: 1.15rem;
+      font-weight: 500;
+      color: #04352F;
+    }
+
+    .link-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      direction: ltr;
+    }
+
+    .link-arrow {
+      color: #9E7B4F;
+      font-size: 1rem;
+      line-height: 1;
+      transition: transform 0.2s ease;
+    }
+
+    .link-item:hover .link-arrow {
+      transform: translate(-3px, -3px);
+    }
+
+    .link-en {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.05rem;
+      font-weight: 500;
+      color: #5E5B55;
+      letter-spacing: 0.02em;
+    }
+  </style>
 </head>
 <body>
-<div class="c">
-  <img class="top-img" src="logo.png" alt="ART">
-  <h1>ART Translation & Consulting</h1>
-  <div class="soc">
-    <a href="https://wa.me/963968302327" target="_blank"><svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.27-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2.01.89 2.15.07.15.12.32.02.51-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.19-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/></svg></a>
-    <a href="https://www.instagram.com/theartoftrans/" target="_blank"><svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg></a>
-    <a href="https://www.facebook.com/theartoftrans" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2.04c-5.5 0-10 4.49-10 10.02 0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.19 2.23.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7a10 10 0 0 0 8.44-9.9c0-5.53-4.5-10.02-10-10.02z"/></svg></a>
-  </div>
-  <div class="list">
-    <a class="btn" href="https://wa.me/963968302327?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%85%D9%83%D8%AA%D8%A8%20ART" target="_blank"><span class="badge"><img src="logo.png" alt=""></span><div class="mid">WhatsApp</div><span class="dots">⋮</span></a>
-    <a class="btn" href="https://www.instagram.com/theartoftrans/" target="_blank"><span class="badge"><img src="logo.png" alt=""></span><div class="mid"><div>Instagram</div><div class="sub"> </div></div><span class="dots">⋮</span></a>
-    <a class="btn" href="https://www.facebook.com/theartoftrans" target="_blank"><span class="badge"><img src="logo.png" alt=""></span><div class="mid">Facebook</div><span class="dots">⋮</span></a>
-    <a class="btn" href="https://maps.app.goo.gl/AwQgiWAWkcwnWr339" target="_blank"><span class="badge"><img src="logo.png" alt=""></span><div class="mid">Location — ساحة المحافظة</div><span class="dots">⋮</span></a>
-  </div>
-</div>
+  <main class="page">
+    <header class="header">
+      <img class="logo" src="logo.png" alt="ART Logo">
+      <h1 class="brand-title">ART</h1>
+      <p class="brand-sub">TRANSLATION &amp; CONSULTING</p>
+    </header>
+
+    <section class="intro">
+      <h2 class="headline-ar">ترجمة معتمدة.. ثقة بلا حدود</h2>
+      <p class="headline-tr">ONAYLI ÇEVİRİ, TAM GÜVEN</p>
+      <div class="accredited-box">معتمدون لدى السفارة التركية</div>
+    </section>
+
+    <nav class="links">
+      <a class="link-item" href="https://wa.me/963968302327?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%85%D9%83%D8%AA%D8%A8%20ART" target="_blank" rel="noopener">
+        <div class="link-right">
+          <span class="link-icon">
+            <svg viewBox="0 0 24 24">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              <path d="M9.5 9.5c.3 1.5 1.5 3.5 3.5 4.5l1.2-1.2c.2-.2.6-.2.8 0l1.2 1.2c.2.2.2.6 0 .8-.6.6-1.5.9-2.4.6-2.5-.8-4.5-2.8-5.3-5.3-.3-.9 0-1.8.6-2.4.2-.2.6-.2.8 0l1.2 1.2c.2.2.2.6 0 .8L9.5 9.5z" stroke-width="1.3"/>
+            </svg>
+          </span>
+          <span class="link-ar">واتساب</span>
+        </div>
+        <div class="link-left">
+          <span class="link-arrow">↖</span>
+          <span class="link-en">WhatsApp</span>
+        </div>
+      </a>
+
+      <a class="link-item" href="https://www.instagram.com/theartoftrans/" target="_blank" rel="noopener">
+        <div class="link-right">
+          <span class="link-icon">
+            <svg viewBox="0 0 24 24">
+              <rect x="3" y="3" width="18" height="18" rx="5" ry="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/>
+            </svg>
+          </span>
+          <span class="link-ar">إنستغرام</span>
+        </div>
+        <div class="link-left">
+          <span class="link-arrow">↖</span>
+          <span class="link-en">Instagram</span>
+        </div>
+      </a>
+
+      <a class="link-item" href="https://www.facebook.com/theartoftrans" target="_blank" rel="noopener">
+        <div class="link-right">
+          <span class="link-icon">
+            <svg viewBox="0 0 24 24">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+            </svg>
+          </span>
+          <span class="link-ar">فيسبوك</span>
+        </div>
+        <div class="link-left">
+          <span class="link-arrow">↖</span>
+          <span class="link-en">Facebook</span>
+        </div>
+      </a>
+
+      <a class="link-item" href="https://maps.app.goo.gl/AwQgiWAWkcwnWr339" target="_blank" rel="noopener">
+        <div class="link-right">
+          <span class="link-icon">
+            <svg viewBox="0 0 24 24">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+          </span>
+          <span class="link-ar">ساحة المحافظة</span>
+        </div>
+        <div class="link-left">
+          <span class="link-arrow">↖</span>
+          <span class="link-en">Location</span>
+        </div>
+      </a>
+    </nav>
+  </main>
 </body>
 </html>
