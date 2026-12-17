@@ -34,7 +34,6 @@
       overflow: hidden;
     }
 
-    /* القوس الأخضر العلوي */
     .header {
       position: relative;
       background-color: #04352F;
@@ -60,7 +59,7 @@
       font-weight: 400;
       color: #C89F5D;
       letter-spacing: 0.42em;
-      padding-left: 0.42em; /* لتوسيط النص مع التباعد */
+      padding-left: 0.42em;
       line-height: 1.1;
       margin-bottom: 12px;
       direction: ltr;
@@ -77,7 +76,6 @@
       direction: ltr;
     }
 
-    /* قسم الشعارات */
     .intro {
       text-align: center;
       padding: 40px 28px 28px;
@@ -113,7 +111,6 @@
       color: #04352F;
     }
 
-    /* قائمة الروابط */
     .links {
       padding: 16px 32px 0;
     }
@@ -167,14 +164,14 @@
     .link-left {
       display: flex;
       align-items: center;
-      gap: 14px;
+      gap: 12px;
       direction: ltr;
     }
 
     .link-arrow {
       color: #9E7B4F;
-      font-size: 1rem;
-      line-height: 1;
+      display: flex;
+      align-items: center;
       transition: transform 0.2s ease;
     }
 
@@ -217,7 +214,12 @@
           <span class="link-ar">واتساب</span>
         </div>
         <div class="link-left">
-          <span class="link-arrow">↖</span>
+          <span class="link-arrow">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="17" y1="17" x2="7" y2="7"/>
+              <polyline points="7 17 7 7 17 7"/>
+            </svg>
+          </span>
           <span class="link-en">WhatsApp</span>
         </div>
       </a>
@@ -234,7 +236,12 @@
           <span class="link-ar">إنستغرام</span>
         </div>
         <div class="link-left">
-          <span class="link-arrow">↖</span>
+          <span class="link-arrow">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="17" y1="17" x2="7" y2="7"/>
+              <polyline points="7 17 7 7 17 7"/>
+            </svg>
+          </span>
           <span class="link-en">Instagram</span>
         </div>
       </a>
@@ -249,7 +256,12 @@
           <span class="link-ar">فيسبوك</span>
         </div>
         <div class="link-left">
-          <span class="link-arrow">↖</span>
+          <span class="link-arrow">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="17" y1="17" x2="7" y2="7"/>
+              <polyline points="7 17 7 7 17 7"/>
+            </svg>
+          </span>
           <span class="link-en">Facebook</span>
         </div>
       </a>
@@ -265,7 +277,12 @@
           <span class="link-ar">ساحة المحافظة</span>
         </div>
         <div class="link-left">
-          <span class="link-arrow">↖</span>
+          <span class="link-arrow">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="17" y1="17" x2="7" y2="7"/>
+              <polyline points="7 17 7 7 17 7"/>
+            </svg>
+          </span>
           <span class="link-en">Location</span>
         </div>
       </a>
